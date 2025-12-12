@@ -3,9 +3,9 @@ package handler
 import (
 	"encoding/json"
 	"net/http"
-	"push-dispatcher/pkg/errors"
-	httperrors "push-dispatcher/pkg/http/errors"
 
+	"github.com/YusifHasanov/dlp-notification-common/errors"
+	httperrors "github.com/YusifHasanov/dlp-notification-common/http/errors"
 	goErrors "github.com/pkg/errors"
 )
 

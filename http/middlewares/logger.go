@@ -2,9 +2,9 @@ package middlewares
 
 import (
 	"net/http"
-	"push-dispatcher/pkg/logger"
 	"time"
 
+	"github.com/YusifHasanov/dlp-notification-common/logger"
 	"github.com/go-chi/chi/v5/middleware"
 )
 

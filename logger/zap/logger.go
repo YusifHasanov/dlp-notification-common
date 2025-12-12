@@ -4,8 +4,7 @@ import (
 	"context"
 	"os"
 
-	"push-dispatcher/pkg/logger"
-
+	"github.com/YusifHasanov/dlp-notification-common/logger"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 )

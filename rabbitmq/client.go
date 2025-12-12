@@ -3,11 +3,11 @@ package rabbitmq
 import (
 	"context"
 	"math/rand"
-	"push-dispatcher/pkg/logger"
 	"sync"
 	"sync/atomic"
 	"time"
 
+	"github.com/YusifHasanov/dlp-notification-common/logger"
 	amqp "github.com/rabbitmq/amqp091-go"
 )
 

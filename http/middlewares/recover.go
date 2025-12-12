@@ -2,7 +2,8 @@ package middlewares
 
 import (
 	"net/http"
-	"push-dispatcher/pkg/logger"
+
+	"github.com/YusifHasanov/dlp-notification-common/logger"
 )
 
 func Recover(next http.Handler) http.Handler {

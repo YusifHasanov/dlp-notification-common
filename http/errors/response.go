@@ -1,6 +1,6 @@
 package httperrors
 
-import "push-dispatcher/pkg/errors"
+import "github.com/YusifHasanov/dlp-notification-common/errors"
 
 type ErrorResponse struct {
 	Error ErrorBody `json:"error"`

@@ -5,11 +5,11 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	errors2 "push-dispatcher/pkg/errors"
-	"push-dispatcher/pkg/logger"
 	"sync"
 	"time"
 
+	errors2 "github.com/YusifHasanov/dlp-notification-common/errors"
+	logger "github.com/YusifHasanov/dlp-notification-common/logger"
 	amqp "github.com/rabbitmq/amqp091-go"
 )
 
